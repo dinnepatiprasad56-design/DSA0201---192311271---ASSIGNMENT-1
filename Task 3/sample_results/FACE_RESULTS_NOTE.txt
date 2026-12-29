@@ -1,0 +1,4 @@
+Face detection and ORB matching are input-dependent.
+No face results are fabricated in this sample package.
+Run task03.py in Google Colab and upload two consented facial images
+to generate face detection and feature-matching outputs.

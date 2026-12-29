@@ -1,0 +1,4 @@
+Vision Level,Operations,Purpose
+Low-Level Vision,"Filtering, smoothing, sharpening, edge detection",Improve image quality
+Mid-Level Vision,Gradient extraction and image segmentation,Identify structural features and candidate regions
+High-Level Vision,Infrastructure category classification,Interpret infrastructure image categories
