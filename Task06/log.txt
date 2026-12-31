@@ -1,0 +1,29 @@
+Used 13 of 13 images, RMS reprojection error 0.4087 px
+Intrinsic matrix K:
+ [[536.0735   0.     342.3705]
+ [  0.     536.0164 235.5369]
+ [  0.       0.       1.    ]]
+fx=536.07 fy=536.02 cx=342.37 cy=235.54
+Distortion (k1 k2 p1 p2 k3): [-0.2651 -0.0467  0.0018 -0.0003  0.2523]
+Extrinsics (rotation vector, translation in square units) and per-image error:
+left01.jpg: r=[0.169 0.276 0.013] t=[-3.01 -4.36 15.99] err=0.193px
+left02.jpg: r=[ 0.413  0.649 -1.337] t=[-2.35  3.32 14.15] err=1.220px
+left03.jpg: r=[-0.277  0.187  0.355] t=[-1.6  -4.02 12.73] err=0.175px
+left04.jpg: r=[-0.111  0.24  -0.002] t=[-3.94 -2.69 13.24] err=0.194px
+left05.jpg: r=[-0.292  0.428  1.313] t=[ 2.34 -4.61 12.69] err=0.159px
+left06.jpg: r=[0.408 0.304 1.649] t=[ 6.69 -2.62 13.46] err=0.183px
+left07.jpg: r=[0.179 0.346 1.868] t=[ 0.78 -2.87 15.58] err=0.238px
+left08.jpg: r=[-0.091  0.48   1.753] t=[ 3.16 -3.52 12.67] err=0.243px
+left09.jpg: r=[ 0.203 -0.424  0.132] t=[-2.66 -3.24 11.14] err=0.301px
+left11.jpg: r=[-0.419 -0.5    1.336] t=[ 1.87 -4.44 13.53] err=0.168px
+left12.jpg: r=[-0.238  0.348  1.531] t=[ 2.03 -4.1  12.89] err=0.202px
+left13.jpg: r=[ 0.463 -0.283  1.239] t=[ 1.35 -3.67 11.67] err=0.462px
+left14.jpg: r=[-0.17  -0.471  1.346] t=[ 1.8  -4.33 12.5 ] err=0.175px
+R =
+ [[ 0.9622  0.0098  0.2721]
+ [ 0.0363  0.9858 -0.1638]
+ [-0.2698  0.1675  0.9482]] 
+Xw = [4. 2. 0.]  Xc = [ 0.8573 -2.2408 15.2484] 
+normalised (0.0562, -0.1470) r^2=0.0248
+projected pixel (372.29, 157.36), detected (372.39, 157.42)
+Row straightness error: 0.599 px before, 0.076 px after undistortion

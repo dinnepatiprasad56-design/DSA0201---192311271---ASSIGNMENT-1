@@ -1,0 +1,8 @@
+MRI 1: candidate area 2.2% of eroded brain mask
+MRI 2: candidate area 2.6% of eroded brain mask
+CBIR: database 150, altered-copy top-1 accuracy 98.7%
+Video: 795 frames, mean moving area 1.68%, high-activity frames 124, peak frame 508
+Multimedia: 20 key frames from 795 frames
+VR: valid disparity pixels 70.5%
+AR: 80 good matches, 75 RANSAC inliers
+time (ms): {'medical': 229, 'cbir_search': 19, 'video+keyframes': 12075, 'vr_depth': 83, 'ar': 192}
