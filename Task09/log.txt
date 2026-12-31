@@ -1,0 +1,6 @@
+views 01-02: matches 1960, 3D points 1543, mean reprojection 0.276 px, median triangulation angle 6.6 deg
+views 01-04: matches 1044, 3D points 791, mean reprojection 0.232 px, median triangulation angle 16.7 deg
+one square (mean of horizontal edges): estimated 0.9956, reference 1.0000, error 0.44%
+board width, 8 squares: estimated 7.9444, reference 8.0000, error 0.70%
+board height, 5 squares: estimated 4.9981, reference 5.0000, error 0.04%
+board diagonal: estimated 9.4263, reference 9.4340, error 0.08%
