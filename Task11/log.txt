@@ -1,0 +1,14 @@
+variance of Laplacian per strip (rows = focus distance, columns = object distance):
+focus       30       45       60       75       90
+ 30.0     6617       23       22       22       22
+ 37.5       30       70       24       22       22
+ 45.0       22     6514       42       25       22
+ 52.5       22      214      781       34       24
+ 60.0       22       40     6655      139       32
+ 67.5       22       27     2550     4394       86
+ 75.0       22       24      183     5750      970
+ 82.5       22       24       68     5492     6380
+ 90.0       22       23       42      950     6408
+variance of Laplacian: estimated strip depths [30.0, 45.5, 61.400001525878906, 77.69999694824219, 90.0] cm, true [30, 45, 60, 75, 90], mean pixel error 1.17 cm
+gradient energy: estimated strip depths [30.0, 45.79999923706055, 61.29999923706055, 77.5999984741211, 90.0] cm, true [30, 45, 60, 75, 90], mean pixel error 1.27 cm
+two-image DFD (focus 37.5 and 75 cm): strip depths [47.5, 45.0, 60.0, 80.0, 90.0] cm, mean pixel error 4.99 cm

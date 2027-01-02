@@ -1,0 +1,12 @@
+initial pair: 1577 points
+camera 2: PnP inliers 770/848, new points 1605
+camera 3: PnP inliers 977/1385, new points 1459
+camera 4: PnP inliers 741/1157, new points 986
+camera 5: PnP inliers 552/897, new points 1230
+camera 6: PnP inliers 732/935, new points 1284
+camera 7: PnP inliers 523/966, new points 1020
+camera 8: PnP inliers 435/727, new points 1327
+camera 9: PnP inliers 390/649, new points 992
+camera 10: PnP inliers 180/361, new points 425
+points 11905, observations 29110, reprojection RMS 1.106 -> 0.871 px
+point cloud 11428 points, mesh 20466 triangles

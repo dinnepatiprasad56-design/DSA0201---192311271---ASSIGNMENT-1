@@ -1,0 +1,2 @@
+Shape-from-shading (1 image): mean normal error 6.28 deg, height RMSE 3.11 px, correlation 0.945
+Photometric stereo (4 images): mean normal error 0.70 deg, height RMSE 0.01 px, correlation 1.000
